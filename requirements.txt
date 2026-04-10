@@ -1,0 +1,6 @@
+openai>=1.14.0
+openai-whisper>=20231117
+srt>=3.5.3
+ffmpeg-python>=0.2.0
+torch
+tqdm
